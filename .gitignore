@@ -1,0 +1,17 @@
+# Java compiled files
+*.class
+
+# Build output
+bin/
+out/
+target/
+
+# IDE files
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+oracleJdk-27
+oracleJdk-27/
